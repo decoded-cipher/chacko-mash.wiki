@@ -22,4 +22,3 @@ To collect the replies & messages from multiple Server Users into a Private chan
 ![image](https://user-images.githubusercontent.com/44474792/132072542-ddefcb90-d80c-4032-8d6e-fb02caac6357.png)
 #
 
-**We're adding more and more features to the Bot, every week.** 😊
